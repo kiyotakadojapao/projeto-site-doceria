@@ -111,7 +111,7 @@ const products = [
         reviews: 6
     },
     {
-        id: 11,
+        id: 12,
         name: "Bombom de Morango",
         category: "doces",
         description: "Morango fresco inteiro, coberto com chocolate nobre e o nosso toque especial.",
@@ -160,8 +160,6 @@ function initFilters() {
             filterBtns.forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
             const category = btn.getAttribute('data-category');
-            // debug
-            console.log('[initFilters] clicou no botão de categoria:', category);
             renderProducts(category);
         });
     });
@@ -195,7 +193,6 @@ function applySavedCategoryFilter() {
 
   // normalizar
   category = String(category).trim().toLowerCase();
-  console.log('[applySavedCategoryFilter] categoria detectada =', category);
 
   // encontrar botão correspondente e ativar visualmente
   const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
@@ -207,7 +204,6 @@ function applySavedCategoryFilter() {
     // remove active de todos e ativa o correto (mesma lógica do initFilters)
     filterBtns.forEach(b => b.classList.remove('active'));
     targetBtn.classList.add('active');
-    console.log('[applySavedCategoryFilter] botão ativado:', targetBtn.dataset.category);
   } else {
     sessionStorage.removeItem('selectedCategory');
     return;
