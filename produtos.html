@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - Doceria · Demonstração</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav>
+        <div class="navbar-content">
+            <a href="index.html" class="logo">🍰 Doceria · Demonstração</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- Produtos -->
+    <section class="products"><p class="aviso">Projeto acadêmico · Preços e avaliações ilustrativos · Sem vendas</p>
+        <h2>Catálogo de demonstração</h2>
+        <div class="category-filter">
+            <button class="filter-btn active" data-category="todos">Todos</button>
+            <button class="filter-btn" data-category="bolos">Bolos de Pote</button>
+            <button class="filter-btn" data-category="copos">Copos da Felicidade</button>
+            <button class="filter-btn" data-category="doces">Doces</button>
+            <button class="filter-btn" data-category="caseiros">Caseirinhos</button>
+        </div>
+        <div class="products-grid" id="productsGrid">
+            <!-- Produtos serão inseridos aqui via JavaScript -->
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
